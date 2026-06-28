@@ -1,0 +1,9 @@
+{
+  "default": {
+    "requireModule": ["ts-node/register"],
+    "require": ["src/steps/**/*.ts", "src/support/**/*.ts"],
+    "paths": ["src/features/**/*.feature"],
+    "format": ["progress", "json:test-results/cucumber-report.json"],
+    "dryRun": false
+  }
+}

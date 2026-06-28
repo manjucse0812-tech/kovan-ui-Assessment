@@ -1,0 +1,21 @@
+{
+  "name": "kovan-ui-assessment",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node scripts/run-cucumber-with-report.js",
+    "test:cucumber": "cucumber-js --config cucumber.json",
+    "report": "node scripts/generate-report.js",
+    "orangehrm.feature": "node scripts/run-cucumber-with-report.js src/features/orangehrm.feature",
+    "test:headed": "node scripts/run-cucumber-with-report.js"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.0.0",
+    "@types/node": "^22.11.0",
+    "playwright": "^1.49.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3",
+    "xlsx": "^0.18.5"
+  }
+}

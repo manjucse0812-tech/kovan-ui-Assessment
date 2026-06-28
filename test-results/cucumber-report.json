@@ -1,0 +1,196 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "orangehrm-recruitment;add-candidate",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Add candidate",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 731957799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 3,
+            "name": "I open the OrangeHRM login page",
+            "match": {
+              "location": "src\\steps\\orangehrm.steps.ts:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3012197600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 4,
+            "name": "I login with credentials from Excel",
+            "match": {
+              "location": "src\\steps\\orangehrm.steps.ts:38"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2640196599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 5,
+            "name": "I should be logged in to the dashboard",
+            "match": {
+              "location": "src\\steps\\orangehrm.steps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 26567900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "I go to the Recruitment page",
+            "match": {
+              "location": "src\\steps\\orangehrm.steps.ts:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1580734599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I open the Add Candidate form",
+            "match": {
+              "location": "src\\steps\\orangehrm.steps.ts:62"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1195174899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I enter candidate name details",
+            "match": {
+              "location": "src\\steps\\orangehrm.steps.ts:66"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1119491200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I select the Senior QA Lead vacancy",
+            "match": {
+              "location": "src\\steps\\orangehrm.steps.ts:70"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1120988699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "I enter candidate contact details",
+            "match": {
+              "location": "src\\steps\\orangehrm.steps.ts:74"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1127660400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "I upload the candidate resume",
+            "match": {
+              "location": "src\\steps\\orangehrm.steps.ts:78"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 551229900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "I enter candidate keywords and comment",
+            "match": {
+              "location": "src\\steps\\orangehrm.steps.ts:82"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1096116299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 15,
+            "name": "I save the candidate",
+            "match": {
+              "location": "src\\steps\\orangehrm.steps.ts:86"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 600826900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 16,
+            "name": "the candidate should be added successfully",
+            "match": {
+              "location": "src\\steps\\orangehrm.steps.ts:90"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3932280500
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 437413200
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "orangehrm-recruitment",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "OrangeHRM recruitment",
+    "tags": [],
+    "uri": "src\\features\\orangehrm.feature"
+  }
+]

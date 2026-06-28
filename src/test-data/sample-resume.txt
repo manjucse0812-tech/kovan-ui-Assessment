@@ -1,0 +1,5 @@
+Sample Resume
+
+Candidate: Manju Mani
+Role: Senior QA Lead
+Skills: QA Automation Testing, Playwright, Cucumber

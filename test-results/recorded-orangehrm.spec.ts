@@ -1,0 +1,70 @@
+const { chromium } = require('playwright');
+
+(async () => {
+  const browser = await chromium.launch({
+    headless: false
+  });
+  const context = await browser.newContext();
+  const page = await context.newPage();
+  await page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login');
+  await page.getByRole('textbox', { name: 'Username' }).click();
+  await page.getByRole('textbox', { name: 'Username' }).fill('');
+  await page.getByRole('textbox', { name: 'Username' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Username' }).fill('A');
+  await page.getByRole('textbox', { name: 'Username' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Username' }).fill('Admin');
+  await page.getByRole('textbox', { name: 'Username' }).press('Tab');
+  await page.getByRole('textbox', { name: 'Password' }).fill('admin123');
+  await page.getByRole('button', { name: 'Login' }).click();
+  await page.getByRole('link', { name: 'Recruitment' }).dblclick();
+  await page.getByRole('button', { name: ' Add' }).dblclick();
+  await page.getByRole('textbox', { name: 'First Name' }).click();
+  await page.getByRole('textbox', { name: 'First Name' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'First Name' }).fill('M');
+  await page.getByRole('textbox', { name: 'First Name' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'First Name' }).fill('Manju ');
+  await page.getByRole('textbox', { name: 'First Name' }).press('Tab');
+  await page.getByRole('textbox', { name: 'Middle Name' }).press('Tab');
+  await page.getByRole('textbox', { name: 'Last Name' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Last Name' }).fill('M');
+  await page.getByRole('textbox', { name: 'Last Name' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Last Name' }).fill('Mani');
+  await page.getByText('-- Select --').click();
+  await page.getByRole('option', { name: 'Senior QA Lead' }).dblclick();
+  await page.getByRole('textbox', { name: 'Type here' }).first().click();
+  await page.getByRole('textbox', { name: 'Type here' }).first().fill('manju@yopmail.com');
+  await page.getByRole('textbox', { name: 'Type here' }).nth(1).dblclick();
+  await page.getByRole('textbox', { name: 'Type here' }).nth(1).fill('9344551762');
+  await page.getByText('Browse').dblclick();
+  await page.getByText('Browse').setInputFiles('Manju Mani - Resume.docx');
+  await page.getByRole('textbox', { name: 'Enter comma seperated words...' }).click();
+  await page.getByRole('textbox', { name: 'Enter comma seperated words...' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Enter comma seperated words...' }).fill('QA T');
+  await page.getByRole('textbox', { name: 'Enter comma seperated words...' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Enter comma seperated words...' }).fill('QA ');
+  await page.getByRole('textbox', { name: 'Enter comma seperated words...' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Enter comma seperated words...' }).fill('QA A');
+  await page.getByRole('textbox', { name: 'Enter comma seperated words...' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Enter comma seperated words...' }).fill('QA Automation ');
+  await page.getByRole('textbox', { name: 'Enter comma seperated words...' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Enter comma seperated words...' }).fill('QA Automation T');
+  await page.getByRole('textbox', { name: 'Enter comma seperated words...' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Enter comma seperated words...' }).fill('QA Automation Testing');
+  await page.locator('textarea').click();
+  await page.locator('textarea').press('CapsLock');
+  await page.locator('textarea').fill('QA ');
+  await page.getByRole('button', { name: 'Save' }).dblclick();
+  await page.getByRole('button', { name: 'Shortlist' }).click();
+  await page.getByRole('textbox', { name: 'Type here' }).dblclick();
+  await page.getByRole('textbox').nth(3).click();
+  await page.getByRole('textbox').nth(3).click();
+  await page.getByRole('textbox').nth(4).click();
+  await page.getByRole('textbox', { name: 'Type here' }).click();
+  await page.getByRole('textbox', { name: 'Type here' }).fill('QA');
+  await page.getByRole('button', { name: 'Save' }).click();
+  await page.close();
+
+  // ---------------------
+  await context.close();
+  await browser.close();
+})();
