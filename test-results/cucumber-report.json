@@ -14,7 +14,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 731957799
+              "duration": 1627610900
             }
           },
           {
@@ -23,11 +23,11 @@
             "line": 3,
             "name": "I open the OrangeHRM login page",
             "match": {
-              "location": "src\\steps\\orangehrm.steps.ts:33"
+              "location": "src\\steps\\orangehrm.steps.ts:39"
             },
             "result": {
               "status": "passed",
-              "duration": 3012197600
+              "duration": 3856108100
             }
           },
           {
@@ -36,11 +36,11 @@
             "line": 4,
             "name": "I login with credentials from Excel",
             "match": {
-              "location": "src\\steps\\orangehrm.steps.ts:38"
+              "location": "src\\steps\\orangehrm.steps.ts:44"
             },
             "result": {
               "status": "passed",
-              "duration": 2640196599
+              "duration": 3064340700
             }
           },
           {
@@ -49,11 +49,11 @@
             "line": 5,
             "name": "I should be logged in to the dashboard",
             "match": {
-              "location": "src\\steps\\orangehrm.steps.ts:43"
+              "location": "src\\steps\\orangehrm.steps.ts:49"
             },
             "result": {
               "status": "passed",
-              "duration": 26567900
+              "duration": 225344699
             }
           },
           {
@@ -62,11 +62,11 @@
             "line": 8,
             "name": "I go to the Recruitment page",
             "match": {
-              "location": "src\\steps\\orangehrm.steps.ts:47"
+              "location": "src\\steps\\orangehrm.steps.ts:53"
             },
             "result": {
               "status": "passed",
-              "duration": 1580734599
+              "duration": 2832011899
             }
           },
           {
@@ -75,11 +75,11 @@
             "line": 9,
             "name": "I open the Add Candidate form",
             "match": {
-              "location": "src\\steps\\orangehrm.steps.ts:62"
+              "location": "src\\steps\\orangehrm.steps.ts:70"
             },
             "result": {
               "status": "passed",
-              "duration": 1195174899
+              "duration": 2156477900
             }
           },
           {
@@ -88,11 +88,11 @@
             "line": 10,
             "name": "I enter candidate name details",
             "match": {
-              "location": "src\\steps\\orangehrm.steps.ts:66"
+              "location": "src\\steps\\orangehrm.steps.ts:74"
             },
             "result": {
               "status": "passed",
-              "duration": 1119491200
+              "duration": 1232253400
             }
           },
           {
@@ -101,11 +101,11 @@
             "line": 11,
             "name": "I select the Senior QA Lead vacancy",
             "match": {
-              "location": "src\\steps\\orangehrm.steps.ts:70"
+              "location": "src\\steps\\orangehrm.steps.ts:78"
             },
             "result": {
               "status": "passed",
-              "duration": 1120988699
+              "duration": 1123379799
             }
           },
           {
@@ -114,11 +114,11 @@
             "line": 12,
             "name": "I enter candidate contact details",
             "match": {
-              "location": "src\\steps\\orangehrm.steps.ts:74"
+              "location": "src\\steps\\orangehrm.steps.ts:82"
             },
             "result": {
               "status": "passed",
-              "duration": 1127660400
+              "duration": 1105980600
             }
           },
           {
@@ -127,11 +127,11 @@
             "line": 13,
             "name": "I upload the candidate resume",
             "match": {
-              "location": "src\\steps\\orangehrm.steps.ts:78"
+              "location": "src\\steps\\orangehrm.steps.ts:86"
             },
             "result": {
               "status": "passed",
-              "duration": 551229900
+              "duration": 542555300
             }
           },
           {
@@ -140,11 +140,11 @@
             "line": 14,
             "name": "I enter candidate keywords and comment",
             "match": {
-              "location": "src\\steps\\orangehrm.steps.ts:82"
+              "location": "src\\steps\\orangehrm.steps.ts:90"
             },
             "result": {
               "status": "passed",
-              "duration": 1096116299
+              "duration": 1095956299
             }
           },
           {
@@ -153,11 +153,11 @@
             "line": 15,
             "name": "I save the candidate",
             "match": {
-              "location": "src\\steps\\orangehrm.steps.ts:86"
+              "location": "src\\steps\\orangehrm.steps.ts:94"
             },
             "result": {
               "status": "passed",
-              "duration": 600826900
+              "duration": 586784299
             }
           },
           {
@@ -166,11 +166,37 @@
             "line": 16,
             "name": "the candidate should be added successfully",
             "match": {
-              "location": "src\\steps\\orangehrm.steps.ts:90"
+              "location": "src\\steps\\orangehrm.steps.ts:98"
             },
             "result": {
               "status": "passed",
-              "duration": 3932280500
+              "duration": 5099799599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "I return to the Recruitment page",
+            "match": {
+              "location": "src\\steps\\orangehrm.steps.ts:102"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1735479499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "the candidate should appear in the recruitment candidate list",
+            "match": {
+              "location": "src\\steps\\orangehrm.steps.ts:106"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1689624400
             }
           },
           {
@@ -178,7 +204,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 437413200
+              "duration": 564271500
             }
           }
         ],

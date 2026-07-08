@@ -13,6 +13,12 @@ interface LoginData {
 let orangeHrmPom: OrangeHrmPom;
 let candidate: CandidateDetails;
 
+function randomLetters(length: number) {
+  const letters = 'abcdefghijklmnopqrstuvwxyz';
+
+  return Array.from({ length }, () => letters[Math.floor(Math.random() * letters.length)]).join('');
+}
+
 function getLoginData(): LoginData {
   const filePath = path.resolve(process.cwd(), 'src', 'test-data', 'loginData.xlsx');
   const workbook = xlsx.readFile(filePath);
@@ -45,8 +51,10 @@ Then('I should be logged in to the dashboard', async function () {
 });
 
 When('I go to the Recruitment page', async function () {
+  const candidateSuffix = randomLetters(6);
+
   candidate = {
-    firstName: 'Manju',
+    firstName: `Manju${candidateSuffix}`,
     lastName: 'Mani',
     vacancy: 'Senior QA Lead',
     email: `manju.${Date.now()}@yopmail.com`,
@@ -89,4 +97,15 @@ When('I save the candidate', async function () {
 
 Then('the candidate should be added successfully', async function () {
   assert.ok(await orangeHrmPom.isCandidateAdded(), 'Expected candidate to be added successfully');
+});
+
+When('I return to the Recruitment page', async function () {
+  await orangeHrmPom.openRecruitmentPage();
+});
+
+Then('the candidate should appear in the recruitment candidate list', async function () {
+  assert.ok(
+    await orangeHrmPom.isCandidateVisibleInList(candidate.firstName, candidate.lastName),
+    'Expected candidate to appear in recruitment candidate list',
+  );
 });

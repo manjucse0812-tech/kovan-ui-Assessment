@@ -23,6 +23,7 @@ export class OrangeHrmPom {
   private readonly saveButton = this.page.getByRole('button', { name: 'Save' });
   private readonly successToast = this.page.locator('.oxd-toast-content').filter({ hasText: /Successfully/i });
   private readonly applicationStage = this.page.locator('.orangehrm-recruitment-status').first();
+  private readonly candidatesTable = this.page.locator('.orangehrm-container');
 
   constructor(private readonly page: Page) {}
 
@@ -87,6 +88,15 @@ export class OrangeHrmPom {
     await this.successToast.waitFor({ timeout: 20000 });
     await this.page.waitForURL(/\/recruitment\/addCandidate\/\d+/i, { timeout: 20000 });
     await this.applicationStage.waitFor({ timeout: 20000 });
+
+    return true;
+  }
+
+  async isCandidateVisibleInList(firstName: string, lastName: string) {
+    const candidateName = `${firstName} ${lastName}`;
+
+    await this.candidatesTable.waitFor({ timeout: 20000 });
+    await this.candidatesTable.getByText(candidateName).waitFor({ timeout: 20000 });
 
     return true;
   }

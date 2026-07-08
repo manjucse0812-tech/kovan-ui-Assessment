@@ -14,3 +14,5 @@ Feature: OrangeHRM recruitment
     And I enter candidate keywords and comment
     And I save the candidate
     Then the candidate should be added successfully
+    When I return to the Recruitment page
+    Then the candidate should appear in the recruitment candidate list
